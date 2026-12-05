@@ -4,11 +4,10 @@
 
 | | |
 |---|---|
-| **Student** | [Your Full Name] |
-| **Student ID / Cohort** | [Student ID] / [Cohort] |
+| **Student** | Chioma Ameh |
+| **Student ID | C11/26/CGRCE/17567
 | **Course** | GRC104: Compliance Frameworks and Legal Requirements |
-| **Assessment** | Case study assignment, marked out of 100 (scenario target: 70) |
-| **Submitted** | 5 December 2026 |
+| **Submitted** | 4 December 2026 |
 | **Version** | v1.0 |
 
 ---
@@ -53,7 +52,7 @@ The document uses the task numbers from the assessment brief as its headings.
 
 ## 4. Summary of the analysis
 
-- **Risk ranking (likelihood × impact):** B Bribery **20, Critical** > A EU–US transfers **16, High** > C Deletion requests **15, High** > D Financial controls **12, High**. Every allegation exceeds a risk appetite of 10, so none can be accepted.
+- **Risk ranking (likelihood × impact):** B Bribery **20, Critical** > A EU-US transfers **16, High** > C Deletion requests **15, High** > D Financial controls **12, High**. Every allegation exceeds a risk appetite of 10, so none can be accepted.
 - **Audit plan:** four objectives, a scope table by business unit and data flow, key audit questions, and a three-document, three-interview, one-control-test evidence plan for Allegation A.
 - **Audit finding (C):** structured as Condition, Criteria, Cause, Effect and Risk Rating. Rated **High**, with the trigger that would escalate it to Critical.
 - **Legal analysis:** SCCs backed by a transfer impact assessment recommended as the most robust post-*Schrems II* mechanism; maximum GDPR fine of €20M or 4% of worldwide turnover, whichever is higher; CCPA right to delete and the difference between CCPA and GDPR private rights of action; the benefits and obligations of a Deferred Prosecution Agreement.
@@ -65,7 +64,7 @@ The document uses the task numbers from the assessment brief as its headings.
 1. GlobalSync is treated as SEC-registered (or about to list), because SOX applies only to such companies. The brief does not state this.
 2. The date of writing is 5 December 2026; the merger is about six months away (early June 2027), so all plan dates fall before it.
 3. The brief gives no turnover figures, sample sizes or names. None were invented; where a number matters, the document says what the audit must establish.
-4. The risk-matrix bands used are Low 1–4, Medium 5–9, High 10–16, Critical 17–25.
+4. The risk-matrix bands used are Low 1–4, Medium 5-9, High 10-16, Critical 17–25.
 
 ## 6. Sources and verification
 
