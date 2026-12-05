@@ -74,24 +74,14 @@ Legal and regulatory sources, the course materials used, and a log of the time-s
 
 ## 7. Responsible AI use
 
-I used an AI-enabled tool while preparing this submission. The tool, how it was used, and my own contribution are set out in [`docs/AI_USE_DECLARATION.md`](docs/AI_USE_DECLARATION.md).
+I used an AI-enabled tool to act as an examiner and review my completed work.
 
 ## 8. Repository structure
 
 ```text
 .
 ├── README.md
-├── .gitignore
-├── .gitattributes
 ├── submission/
-│   └── GlobalSync_Compliance_Assignment.pdf    # the submitted document
-├── source/
-│   └── GlobalSync_Compliance_Assignment.docx   # editable original
-└── docs/
-    ├── SOURCES.md                              # sources and verification log
-    └── AI_USE_DECLARATION.md                   # responsible AI-use statement
+│   └── GlobalSync_Compliance_Assignment.pdf    
 ```
 
-## 9. Academic integrity and rights
-
-This repository contains my own coursework for GRC104. Course slides, class recordings and transcripts are **not** included, because they belong to the course provider and contain other students' information. All rights reserved; please do not reuse this work without permission.
